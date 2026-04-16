@@ -1,0 +1,10 @@
+{
+    "yolo_encrimesa": {
+        "ia": "YOLO",
+        "url": "http://localhost:5001/",
+        "weights": "prueba_encrimesa_alex.pt",
+        "model_cfg": null,
+        "names": null,
+        "slices": false
+    }
+}

@@ -1,0 +1,73 @@
+{
+    "pieza_encrimesa": {
+        "name": "pieza_encrimesa",
+        "model": "pieza_encrimesa",
+        "cycle_time": 1,
+        "views_sequence": [["pieza"]],
+        "results": ["KO", "OK"],
+        "bias": "KO",
+        "views": {
+            "pieza":
+                {
+                    "name": "pieza",
+                    "camera_name": "camara_encrimesa"
+                }
+        },            
+        "rois": {
+            "Circulo1": {
+                "name": "circulo",
+                "view": "pieza",
+                "threshold": 0.2,
+                "ignore": false,
+                "bias": "OK",
+                "toclassify": false
+            },
+            "Hueco1": {
+                "name": "hueco",
+                "view": "pieza",
+                "threshold": 0.2,
+                "ignore": false,
+                "bias": "OK",
+                "toclassify": false
+            },
+
+            "Circulo2": {
+                "name": "circulo",
+                "view": "pieza",
+                "threshold": 0.2,
+                "ignore": false,
+                "bias": "OK",
+                "toclassify": false
+            },
+            "Hueco2": {
+                "name": "hueco",
+                "view": "pieza",
+                "threshold": 0.2,
+                "ignore": false,
+                "bias": "OK",
+                "toclassify": false
+            },
+            "Circulo3": {
+                "name": "circulo",
+                "view": "pieza",
+                "threshold": 0.2,
+                "ignore": false,
+                "bias": "OK",
+                "toclassify": false
+            },
+            "Hueco3": {
+                "name": "hueco",
+                "view": "pieza",
+                "threshold": 0.2,
+                "ignore": false,
+                "bias": "OK",
+                "toclassify": false
+            }
+        },
+        "parts": {
+        },
+        "anomalies": {},
+        "angles": {},
+        "distances": {}
+    }
+}

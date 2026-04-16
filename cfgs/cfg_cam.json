@@ -1,0 +1,38 @@
+{
+    "camera_1": {
+        "connection": "genicam",
+        "serial_number": "FBE22090258",
+        "ip": null,
+        "cfg": null,
+        "timeout": 2.0,
+        "hdr": {
+            "on": false,
+            "mode": "Debevec",
+            "gamma": 2.2,
+            "exposure_times": [
+                7500,
+                15000,
+                30000
+            ]
+        },
+        "path_simulated": "imgs/camera_1"
+    },
+    "camera_2": {
+        "connection": "genicam",
+        "serial_number": "Integrated Camera",
+        "ip": null,
+        "cfg": null,
+        "timeout": 2.0,
+        "hdr": {
+            "on": false,
+            "mode": "Debevec",
+            "gamma": 2.2,
+            "exposure_times": [
+                7500,
+                15000,
+                30000
+            ]
+        },
+        "path_simulated": "imgs/camera_2"
+    }
+}
